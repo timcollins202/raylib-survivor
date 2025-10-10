@@ -3,6 +3,12 @@
 
 #include <raylib.h>
 
+enum Direction
+{
+    LEFT,
+    RIGHT
+};
+
 class Sprite
 {
   public:

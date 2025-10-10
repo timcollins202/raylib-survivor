@@ -20,7 +20,7 @@ int main()
     std::vector<Projectile> projectiles;
 
     // Game loop
-    while (WindowShouldClose() == false)
+    while (!WindowShouldClose())
     {
         // 1. Event handling
 

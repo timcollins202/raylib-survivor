@@ -25,13 +25,26 @@ void Player::HandlePlayerInput()
     float dy = 0.0f;
 
     if (IsKeyDown(KEY_W))
+    {
         dy -= 1.0f;
+    }
+
     if (IsKeyDown(KEY_S))
+    {
         dy += 1.0f;
+    }
+
     if (IsKeyDown(KEY_A))
+    {
+        // direction = Direction::LEFT;
         dx -= 1.0f;
+    }
+
     if (IsKeyDown(KEY_D))
+    {
+        // direction = Direction::RIGHT;
         dx += 1.0f;
+    }
 
     // Normalize only if moving
     if (dx != 0.0f || dy != 0.0f)

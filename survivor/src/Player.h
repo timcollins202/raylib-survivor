@@ -9,6 +9,12 @@
 #define PLAYER_HEIGHT 60
 #define PLAYER_WIDTH 40
 
+// enum Direction
+// {
+//     LEFT,
+//     RIGHT
+// };
+
 class Player : public Sprite
 {
   protected:
@@ -20,6 +26,7 @@ class Player : public Sprite
     }
 
     int attackTimer = 0;
+    // Direction direction = RIGHT;
 
     void Draw();
     void Update(std::vector<Projectile> &projectiles);
